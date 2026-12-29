@@ -1,0 +1,24 @@
+name: Data-free reproducibility checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e '.[test]'
+      - run: python -m pip check
+      - run: |
+          test -z "$(git ls-files data/raw results/predictions.csv results/vintage_comparison.csv)"
+          python -m pytest -q
+      - run: python research.py --demo --output outputs/demo
+      - run: python verify.py --data-dir outputs/demo/demo_inputs --results outputs/demo
+      - run: python -c "import nbformat; from nbclient import NotebookClient; nb=nbformat.read('notebooks/economic_regime.ipynb', as_version=4); nbformat.validate(nb); NotebookClient(nb, timeout=180, kernel_name='python3').execute()"

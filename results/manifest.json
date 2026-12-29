@@ -1,0 +1,41 @@
+{
+  "snapshot_retrieved": "2026-12-24",
+  "first_origin": "1976-01",
+  "last_origin": "2024-05",
+  "first_target": "1976-07",
+  "last_target": "2024-11",
+  "n_forecasts": 581,
+  "recession_months": 58,
+  "episode_count": 6,
+  "config": {
+    "horizon": 6,
+    "market_lag": 1,
+    "macro_lag": 2,
+    "label_delay": 24,
+    "start": "1976-01",
+    "end": "2024-05"
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "sha256": {
+    "data/raw/fred_2026-12-24.csv": "4e84ef6a106bccaf82df00e49c3f16c76fd626913d8a4b3e9fe76d995883e4d7",
+    "data/raw/alfred_00.csv": "d47c8a4657e9dc024c64de58b342038e720e8163d29eec15429cd63bb4d4a648",
+    "data/raw/alfred_01.csv": "f178446d0398b5a0fe354037a2c83d989986024212671c5f50d657cdfb99f96e",
+    "data/raw/alfred_02.csv": "618040c800234aca37f4c05b467885b44cabfa45fe891af83dfe93868def7854",
+    "data/raw/alfred_03.csv": "5f270c53b956ea7516b5cb11f3dcec711f50a09ad4c6a2cf98cbefd5e19f875a",
+    "data/raw/alfred_04.csv": "bdd7523459619031ca79d1f87e7c7c328f9c3132cfcb222f7564882644ab4836",
+    "data/raw/alfred_05.csv": "9806a772c569d12725aa86f143628adb9be3d4a7dadf51fd14f82d9ae52de9b7",
+    "data/raw/alfred_06.csv": "e49797fbdfb3580807beb77830a3c59019aac4137bfe45e9ff06ddff444fef14",
+    "data/raw/alfred_07.csv": "b3d48714f6de36cc9c34180eb072a429b92eb31bea90ed4d5d776bb38a192b21",
+    "data/raw/alfred_08.csv": "71256e8a56ed5807855547fa9315d54785cc5ca8bba99290c8911844dc52bc1f",
+    "data/raw/alfred_09.csv": "85ebd9f490fd686756a4d8cfc2c8e4d8fae9ddba6c8cda7a39eb19d40a61e82e",
+    "data/raw/alfred_10.csv": "1e2b4e6dc5e2c8c6c495bec3db4710023bd4a0102abefa9a8600a7b95fc0f5a0",
+    "data/raw/alfred_11.csv": "5d41deee8790b28c86226c9d8026794c9bdf7dd0caf64880b81207ccf1ae0f8b"
+  }
+}

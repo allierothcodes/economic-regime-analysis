@@ -1,0 +1,8 @@
+{
+  "n": 69,
+  "positives": 5,
+  "mean_abs_probability_change": 0.00889974370128333,
+  "max_abs_probability_change": 0.05585598759530175,
+  "brier_latest": 0.09325467584182703,
+  "brier_historical": 0.09158846489691763
+}

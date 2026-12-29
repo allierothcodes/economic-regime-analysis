@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "method": "Independent statsmodels Probit, original units; Newton optimizer",
+  "origins_verified": 581,
+  "probabilities_verified": 2324,
+  "tolerance_absolute": 2e-06,
+  "max_absolute_difference": {
+    "frequency": 4.991562718714704e-13,
+    "term_probit": 9.412644996764641e-09,
+    "financial_probit": 3.2447454278994314e-08,
+    "macro_financial_probit": 4.754720628330489e-08
+  }
+}
